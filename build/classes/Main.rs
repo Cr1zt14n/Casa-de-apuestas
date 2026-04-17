@@ -1,0 +1,12 @@
+Persona
+CasaDeApuestas
+Apuesta
+EventoDeportivo
+CalculableGanancia
+ApuestaMultiple
+LineaApuesta
+Main
+TipoPronostico
+Jugador
+TicketApuesta
+ApuestaSimple
